@@ -13,3 +13,11 @@
 7. Follow the instructions at your new repository page on GitHub to connect the downloaded repository with your created repository
 8. Now [connect Keystatic to the repository](https://keystatic.com/docs/github-mode)
  
+## Hosting (Vercel)
+Go through a tutorial or just read the docs on how to use Vercel: https://vercel.com/docs.
+A quick rundown:
+* Create Vercel account
+* Connect your GitHub to it
+* Choose your repository for the deploy
+* Set the `.env` variables, which were created once we connected Keystatic to the repository
+* Set domain (can be updated later) and publish
