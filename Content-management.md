@@ -14,7 +14,7 @@
 * It is recommended and in some places is enforced to use Cloud Images instead of Local ones to save on hosting limits. You can use services like [ImgBB](https://imgbb.com/), [Imgur](https://imgur.com/) or any other Cloud provider to host your images
 * Unfortunately, you can't preview the Posts you create. The only way to see how things look is to publish a Post or to create and run a local environment (Advanced)
 * If you save a Post as a Draft, it will not be visible on the website
-* A blog post should always have a Category as it is a part of an URL. You can choose "No category", but it is just a Category anyway, it just doesn't have any theme behind it
+* A blog post should always have a Category as it is a part of an URL. You can choose "No category", but it is still a Category, it just doesn't have any theme behind it
 * Tags are optional
 * Comments link is optional. If you don't specify it, the button will not appear
 
