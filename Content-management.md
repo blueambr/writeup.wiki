@@ -1,4 +1,4 @@
-![Screenshot of the Admin panel in the Desktop mode](https://github.com/blueambr/writeup/blob/main/github/images/keystatic-desktop.png)
+![Screenshot of the Admin panel](https://github.com/blueambr/writeup/blob/main/github/images/dashboard.png)
 
 # Important info
 
@@ -7,6 +7,8 @@
 * Keystatic uses GitHub to reflect changes you make, which means that every document Save you do, a new commit on GitHub will be created. Keep this in mind and try to group your changes under one Save for efficiency and to avoid hitting any limits, which might be present on a hosting platform
 
 # Posts
+
+![Screenshot of a Post in the Admin panel](https://github.com/blueambr/writeup/blob/main/github/images/posts.png)
 
 * HTML is allowed in the body of a Post. Make sure you don't upload any malware this way
 * It is recommended and in some places is enforced to use Cloud Images instead of Local ones to save on hosting limits. You can use services like [ImgBB](https://imgbb.com/), [Imgur](https://imgur.com/) or any other Cloud provider to host your images
