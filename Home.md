@@ -15,9 +15,19 @@
  
 ## Hosting (Vercel)
 Go through a tutorial or just read the docs on how to use Vercel: https://vercel.com/docs.
+
 A quick rundown:
 * Create Vercel account
 * Connect your GitHub to it
 * Choose your repository for the deploy
 * Set the `.env` variables, which were created once we connected Keystatic to the repository
 * Set domain (can be updated later) and publish
+
+## Access
+After everything's done you should be able to access your website using a specified link from Vercel or the domain you set up.
+
+If you put `/keystatic` after the link, you will be able to access the Admin panel (after you authorize with your GitHub account).
+
+***
+
+Next: Content management
