@@ -18,6 +18,6 @@
 * Tags are optional
 * Comments link is optional. If you don't specify it, the button will not appear
 
-# Categories
+# Categories and Tags
 
-# Tags
+You will be able to choose from the Categories and Tags you create here, while creating or editing a Post. Consider this a way to filter and categorize the Posts you create.
