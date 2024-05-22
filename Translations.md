@@ -4,4 +4,4 @@ The primary setting for the website language is placed in the [Configuration](ht
 
 "UI: Website" has all the strings for the actual website and "UI: Admin" has all the strings for the Admin panel.
 
-With this and the language of the website you can translate the platform to any existing language.
+With this and the Language of the website from the Configuration you can translate the platform to any existing language.
