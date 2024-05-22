@@ -6,9 +6,10 @@
 
 1. You need to have a GitHub account
 2. Create a new repository in your GitHub account
-3. Download the WriteUp repository
-
-![Screenshot of the Download ZIP option on GitHub](https://github.com/blueambr/writeup/blob/main/github/images/download.png)
-
-4. Access the downloaded repository using a Terminal, CMD, Powershell, etc.
-5. Run `git init` command
+3. Install [Git](https://git-scm.com/)
+4. Download the WriteUp repository
+5. Access the downloaded repository using a Terminal, Git BASH, PowerShell, CMD, etc.
+6. Run `git init` command (Git should be installed)
+7. Follow the instructions at your new repository page on GitHub to connect the downloaded repository with your created repository
+8. Now [connect Keystatic to the repository](https://keystatic.com/docs/github-mode)
+ 
