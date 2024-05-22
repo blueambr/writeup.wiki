@@ -1,4 +1,4 @@
-![Screenshot of the Admin panel](https://github.com/blueambr/writeup/blob/main/github/images/configuration.png)
+![Screenshot of the Website settings in the Admin panel](https://github.com/blueambr/writeup/blob/main/github/images/configuration.png)
 
 # Website
 Here you can change the general settings for the website. Some are related to the presentation (Language, Title, Favicon, etc.), some to SEO (Description, Open Graph, etc.), some to PWA (Webmanifest). Go carefully through every setting and set them up to reflect the type of content you will be creating for the website.
