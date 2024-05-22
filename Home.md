@@ -30,4 +30,4 @@ If you put `/keystatic` after the link, you will be able to access the Admin pan
 
 ***
 
-Next: Content management
+Next: [Content management](https://github.com/blueambr/writeup/wiki/Content-management)
