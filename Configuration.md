@@ -9,7 +9,7 @@ Socials are placed in the Footer.
 
 # Posts Grid and Post Page
 
-These allow you to set the number of posts per page (or the number of related posts at the end of a Post) and the aspect ration with dimensions for the images used there. Experiment with it to find an option to your liking or just leave as is, if everything looks fine to you already.
+These allow you to set the number of posts per page (or the number of related posts at the end of a Post) and the aspect ratio with dimensions for the images used there. Experiment with it to find an option to your liking or just leave as is, if everything looks fine to you already.
 
 ***
 
